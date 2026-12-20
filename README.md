@@ -5,4 +5,4 @@
 
 One sentence naming the single best upgrade that turns a packet of instant noodles into a restaurant-grade bowl: an egg yolk and Kewpie mayo slurry tempered with the hot broth.
 
-Whisk one egg yolk with Kewpie mayo and grated garlic in your bowl, then stream in steaming broth until the thin soup turns silky, golden and garlicky, clinging like tonkotsu.
+Whisk one egg yolk, a spoon of Kewpie mayo and grated garlic in your bowl, then stream in hot broth until it turns silky, golden and garlicky, clinging to noodles like tonkotsu.

@@ -1,10 +1,15 @@
 import os
 
 ENTRY = (
-    "Whisk one egg yolk with Kewpie mayo and grated garlic in your bowl, "
-    "then stream in steaming broth until the thin soup turns silky, "
-    "golden and garlicky, clinging like tonkotsu."
+    "Whisk one egg yolk, a spoon of Kewpie mayo and grated garlic in your "
+    "bowl, then stream in hot broth until it turns silky, golden and "
+    "garlicky, clinging to noodles like tonkotsu."
 )
+
+# Gate guard: one sentence, at most 180 characters.
+assert len(ENTRY) <= 180, f"entry is {len(ENTRY)} chars, gate is 180"
+assert ENTRY.endswith(".") and ENTRY.count(".") == 1, "entry must be one sentence"
+assert "\n" not in ENTRY, "entry must be a single line"
 
 
 def main() -> None:
